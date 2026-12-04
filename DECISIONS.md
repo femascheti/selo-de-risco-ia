@@ -127,3 +127,10 @@
 - **Origem**: pedido da usuária; tamanho, formato e limite das imagens foram escolha do Claude.
 - **Verificação**: Chromium local, 1366 px: rolagem para o critério 2 a partir do fim da página; upload e colagem de imagem; rascunho e relatório com as imagens; sem erros no console.
 - **Reversão**: reverter este commit.
+
+## 2026-12-04: campos de registro e fonte alinhados; botão de imagem abaixo dos dois
+
+- **Contexto**: a usuária apontou que "Registro do que encontrou" e "Fonte ou evidência" estavam desalinhados e pediu o botão de anexar imagem embaixo dos dois campos.
+- **Decisão**: as duas caixas de texto ficam alinhadas pela base (o rótulo mais longo quebra para cima). O botão "Anexar imagem", a dica e as miniaturas passaram para uma linha própria, com a largura dos dois campos. A dica agora diz que a colagem funciona "em um dos campos acima".
+- **Verificação**: Chromium local, 1366 px (caixas na mesma altura) e 390 px (campos empilhados).
+- **Reversão**: reverter este commit.
