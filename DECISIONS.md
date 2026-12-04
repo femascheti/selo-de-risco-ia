@@ -119,3 +119,11 @@
 - **Decisão**: `logos/logo-2.png` foi substituído por `logos/logo-tltl-tc.png`, feito a partir do arquivo enviado e com a margem branca recortada. A altura no rodapé foi ajustada para 56 px no computador e 42 px no celular, mantendo o equilíbrio com os demais logos. "Como funciona" passou de 18 para 21 px no computador e de 16 para 18 px no celular.
 - **Origem**: pedido da usuária no chat.
 - **Reversão**: reverter este commit.
+
+## 2026-12-04: Resolução CNE/CP nº 1/2026, imagens como evidência e rolagem ao trocar de critério
+
+- **Contexto**: a usuária pediu (1) que a base normativa cite a Resolução CNE/CP nº 1/2026 no lugar do parecer do CNE; (2) um jeito de anexar foto ou captura de tela em "Fonte ou evidência"; (3) que, ao trocar de critério em "Avaliar uma plataforma", a página volte ao topo do critério, porque não ficava claro onde a pessoa estava.
+- **Decisão**: (1) Nos 9 critérios e no roteiro de Adequação à faixa etária, "Parecer CNE/CP nº 15/2026, homologado em 10/11/2026" passou a "Resolução CNE/CP nº 1/2026, que institui as Diretrizes para a Utilização da IA na Educação Brasileira". A resolução, de 11/11/2026 e publicada no DOU de 12/11/2026, tem o parecer como fundamento. O resumo de cada diretriz foi mantido; a referência por artigo da resolução ainda não foi feita. (2) Botão "Anexar imagem" abaixo de "Fonte ou evidência", com colagem por Ctrl+V nos campos de registro e de fonte. Até 4 imagens por critério, reduzidas a no máximo 1400 px e gravadas como JPEG (qualidade 0,72), porque o acervo e o rascunho ficam no localStorage, que tem cerca de 5 MB. As imagens entram em `imagens` no registro, no rascunho compartilhado (por critério) e nos dois relatórios (tela e arquivo baixado). Se faltar espaço, a ferramenta avisa. (3) Ao clicar na roda ou em "Critério anterior"/"Próximo critério", a página rola até o cabeçalho do critério, descontando o menu fixo, em qualquer largura de tela; o cabeçalho pisca rapidamente (desligado com movimento reduzido) e recebe o foco para leitores de tela.
+- **Origem**: pedido da usuária; tamanho, formato e limite das imagens foram escolha do Claude.
+- **Verificação**: Chromium local, 1366 px: rolagem para o critério 2 a partir do fim da página; upload e colagem de imagem; rascunho e relatório com as imagens; sem erros no console.
+- **Reversão**: reverter este commit.
