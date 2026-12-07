@@ -715,16 +715,16 @@ function reportHTML(ev){
   const rows = ITEMS.map(i => {
     const lv = (ev.niveis && ev.niveis[i.id]) || 'nv'; const L = LV[lv];
     return `<tr><td><b>${esc(i.name)}</b><br><span class="muted">${esc(CATNAME[i.cat])}</span></td>
-      <td><span class="pill ${L.dark?'dark':''}" style="background:${L.color}">${esc(L.name)}</span></td>
-      <td>${esc(levelText(ev, i.id))}${(ev.checks && ev.checks[i.id] && ev.checks[i.id].length) ? `<br><span class="muted">Verificações marcadas no roteiro: ${ev.checks[i.id].length} de ${(i.roteiro ? i.roteiro.passos.reduce((n, p) => n + ((p.checks || []).length), 0) : 0)}</span>` : ''}</td>
-      <td>${esc((ev.fontes && ev.fontes[i.id]) || ((ev.imagens && ev.imagens[i.id] && ev.imagens[i.id].length) ? '' : '—'))}${(ev.imagens && ev.imagens[i.id] && ev.imagens[i.id].length) ? `<span class="rep-imgs">${ev.imagens[i.id].map((src,k) => `<img src="${src}" alt="Evidência ${k+1}">`).join('')}</span>` : ''}${(ev.porCriterio && ev.porCriterio[i.id] && ev.participantes && ev.participantes.length > 1) ? `<span class="muted por">Respondido por ${esc(ev.porCriterio[i.id].por)} em ${fmtDate(ev.porCriterio[i.id].em)}</span>` : ''}</td></tr>`;
+      <td data-lb="Nível"><span class="pill ${L.dark?'dark':''}" style="background:${L.color}">${esc(L.name)}</span></td>
+      <td data-lb="Motivo da classificação">${esc(levelText(ev, i.id))}${(ev.checks && ev.checks[i.id] && ev.checks[i.id].length) ? `<br><span class="muted">Verificações marcadas no roteiro: ${ev.checks[i.id].length} de ${(i.roteiro ? i.roteiro.passos.reduce((n, p) => n + ((p.checks || []).length), 0) : 0)}</span>` : ''}</td>
+      <td data-lb="Fonte ou evidência">${esc((ev.fontes && ev.fontes[i.id]) || ((ev.imagens && ev.imagens[i.id] && ev.imagens[i.id].length) ? '' : '—'))}${(ev.imagens && ev.imagens[i.id] && ev.imagens[i.id].length) ? `<span class="rep-imgs">${ev.imagens[i.id].map((src,k) => `<img src="${src}" alt="Evidência ${k+1}">`).join('')}</span>` : ''}${(ev.porCriterio && ev.porCriterio[i.id] && ev.participantes && ev.participantes.length > 1) ? `<span class="muted por">Respondido por ${esc(ev.porCriterio[i.id].por)} em ${fmtDate(ev.porCriterio[i.id].em)}</span>` : ''}</td></tr>`;
   }).join('');
   return `<p class="eyebrow">Relatório de avaliação</p>
     <h3>${esc(ev.nome)}</h3>
     <p class="muted">${ev.versao ? esc(ev.versao)+' · ' : ''}Avaliada em ${fmtDate(ev.data)}${ev.avaliador ? ' · '+esc(ev.avaliador) : ''}</p>
     ${ev.preliminar ? '<p><b>Análise preliminar.</b> Baseada só em documentos públicos, sem uso da plataforma e antes da rubrica. Critérios sem evidência ficaram como Não avaliado. A rede deve validar cada classificação.</p>' : ''}
     <div class="verdict"><b>${esc(v.title)}</b><span>${esc(v.text)}</span></div>
-    <div class="tbl"><table><thead><tr><th>Critério</th><th>Nível</th><th>Motivo da classificação</th><th>Fonte ou evidência</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="tbl"><table class="rep-tbl"><thead><tr><th>Critério</th><th>Nível</th><th>Motivo da classificação</th><th>Fonte ou evidência</th></tr></thead><tbody>${rows}</tbody></table></div>
     ${ev.obs ? `<p><b>Observações:</b> ${esc(ev.obs)}</p>` : ''}
     <p class="muted">Este relatório registra a análise da rede. Não é certificação. A decisão de uso cabe à rede, e a classificação deve ser revista quando os termos ou as funções da plataforma mudarem.</p>`;
 }

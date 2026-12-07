@@ -165,3 +165,14 @@
 - **Origem**: pedido da usuária; texto da linha de apoio e desenho do quadro foram escolha do Claude, a partir da página de preparação.
 - **Verificação**: Chromium local, 1366 e 390 px; o botão abre #preparar.
 - **Reversão**: reverter este commit.
+
+## 2026-12-07: revisão para celular, tablet e computador
+
+- **Contexto**: a usuária pediu que a ferramenta se adapte aos diferentes formatos de tela.
+- **Teste**: todas as páginas (início, o que preparar, acervo, avaliar, radar e relatório) em 360, 390, 768, 1024, 1366 e 1920 px, procurando rolagem lateral e elementos fora da tela.
+- **Problemas e correções**:
+  - "O que preparar" vazava para a direita no celular (até 614 px numa tela de 390): a tabela de áreas herdava a largura mínima de 560 px das tabelas do relatório. Os cartões passaram a uma coluna que respeita a tela, e no celular a tabela de áreas vira lista (critério e, embaixo, as áreas).
+  - Menu no celular ocupava cerca de 200 px fixos no topo: agora logos e "Como funciona" ficam numa linha e os botões em outra, com rótulos curtos ("Início", "Acervo", "Avaliar"); a partir de 561 px os rótulos voltam completos. Cerca de 110 px de altura.
+  - Relatório no celular exigia rolar a tabela para o lado: abaixo de 640 px cada critério vira um bloco com nível, "Motivo da classificação" e "Fonte ou evidência" rotulados. No arquivo baixado e na impressão, a tabela continua igual.
+- **Sem mudança**: tablet e computador já se ajustavam bem; em telas grandes o conteúdo fica centralizado com largura máxima.
+- **Reversão**: reverter este commit.

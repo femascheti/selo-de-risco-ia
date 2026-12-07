@@ -506,3 +506,55 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .prep-ico{flex:none;width:40px;height:40px;fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .prep-call .prep-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;white-space:nowrap}
 @media (max-width:560px){.prep-ico{display:none}.prep-call .prep-btn{width:100%;justify-content:center;white-space:normal}}
+
+/* ---------- ajustes para celular e tablet (2026-12-07) ---------- */
+/* página "O que preparar": os cartões não podem passar da largura da tela */
+.prep-card{min-width:0}
+@media (max-width:700px){
+  .prep-grid{grid-template-columns:minmax(0,1fr)}
+  .prep-areas{width:100%;table-layout:auto}
+  .prep-areas td,.prep-areas th{overflow-wrap:anywhere}
+}
+/* menu compacto no celular: logos e "Como funciona" numa linha, botões curtos na outra */
+@media (max-width:560px){
+  .nav-in{row-gap:8px;column-gap:6px;padding-top:8px;padding-bottom:10px}
+  .nav-brand{order:1}
+  .nav-help{order:2;width:auto!important;margin:0 0 0 auto!important;font-size:16px;min-height:44px;padding:0 6px}
+  .nav-tltl{order:3;margin-left:6px!important}
+  .nav-links{order:4;width:100%;gap:6px}
+  .nav-links a{min-height:44px;padding:6px 8px;font-size:17px;white-space:nowrap}
+  .nav-links .nl-x{display:none}
+  .nav-brand .logo-plate img{height:40px!important}
+  .nav-tltl img{height:34px!important}
+}
+@media (max-width:374px){
+  .nav-brand .logo-plate img{height:34px!important}
+  .nav-help{font-size:15px;padding:0 2px}
+}
+@media (max-width:560px){
+  .prep-areas,.prep-areas tbody,.prep-areas tr,.prep-areas th,.prep-areas td{display:block;width:auto}
+  .prep-areas tr{padding:8px 0;border-bottom:1px solid var(--line)}
+  .prep-areas th,.prep-areas td{border:0;padding:2px 0}
+  .prep-areas td{display:flex;flex-wrap:wrap;gap:4px}
+  .prep-areas td .area{margin:0}
+}
+.prep-areas{min-width:0}
+/* relatório no celular: cada critério vira um bloco, sem rolagem lateral */
+@media (max-width:640px){
+  .rep-tbl{min-width:0}
+  .rep-tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .rep-tbl,.rep-tbl tbody,.rep-tbl tr,.rep-tbl td{display:block;width:auto}
+  .rep-tbl tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  .rep-tbl td{border:0;padding:4px 0}
+  .rep-tbl td[data-lb]::before{content:attr(data-lb);display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .rep-tbl td[data-lb="Nível"]::before{display:none}
+}
+@media (max-width:560px){
+  .nav-brand .logo-plate img{height:36px!important}
+  .nav-help{font-size:15px;padding:0 2px}
+  .nav-tltl img{height:30px!important}
+}
+@media (max-width:374px){
+  .nav-brand .logo-plate img{height:30px!important}
+  .nav-help{font-size:14px}
+}
