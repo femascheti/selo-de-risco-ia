@@ -493,3 +493,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 /* logo do Observatório um pouco menor */
 .nav-brand .logo-plate img{height:54px!important}
 @media (max-width:560px){.nav-brand .logo-plate img{height:42px!important}}
+/* logos das fundações um pouco menores */
+.site-foot .lg-itau{--lh:58px}
+.site-foot .lg-ftv{--lh:48px}
+@media (max-width:560px){.site-foot .lg-itau{--lh:50px}.site-foot .lg-ftv{--lh:42px}}

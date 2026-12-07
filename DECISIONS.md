@@ -150,3 +150,10 @@
 - **Origem**: pedido da usuária; as medidas foram escolha do Claude.
 - **Verificação**: Chromium local, 1366, 1024 e 390 px.
 - **Reversão**: reverter este commit.
+
+## 2026-12-07: logos das fundações menores no rodapé
+
+- **Contexto**: a usuária pediu os logos da Fundação Itaú e da Fundação Telefônica Vivo um pouco menores.
+- **Decisão**: Itaú de 70 para 58 px e Telefônica Vivo de 58 para 48 px (no celular, 60→50 e 50→42 px), mantendo a proporção entre os dois.
+- **Origem**: pedido da usuária; as medidas foram escolha do Claude.
+- **Reversão**: reverter este commit.
