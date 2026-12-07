@@ -497,3 +497,12 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .site-foot .lg-itau{--lh:58px}
 .site-foot .lg-ftv{--lh:48px}
 @media (max-width:560px){.site-foot .lg-itau{--lh:50px}.site-foot .lg-ftv{--lh:42px}}
+
+/* chamada para "o que preparar" na página inicial */
+.prep-call{display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap;margin-top:18px;padding:14px 18px;background:var(--soft);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:8px;color:var(--ink);font-size:16px}
+.prep-call>div{flex:1 1 260px;min-width:0}
+.prep-call p{margin:0}
+.prep-call .prep-t{font-family:var(--display);font-size:22px;font-weight:700;color:var(--head);line-height:1.1;margin-bottom:2px}
+.prep-ico{flex:none;width:40px;height:40px;fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.prep-call .prep-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;white-space:nowrap}
+@media (max-width:560px){.prep-ico{display:none}.prep-call .prep-btn{width:100%;justify-content:center;white-space:normal}}

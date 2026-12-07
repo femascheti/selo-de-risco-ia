@@ -157,3 +157,11 @@
 - **Decisão**: Itaú de 70 para 58 px e Telefônica Vivo de 58 para 48 px (no celular, 60→50 e 50→42 px), mantendo a proporção entre os dois.
 - **Origem**: pedido da usuária; as medidas foram escolha do Claude.
 - **Reversão**: reverter este commit.
+
+## 2026-12-07: chamada para "o que preparar" mais visível na página inicial
+
+- **Contexto**: a usuária pediu mais destaque para "Primeira avaliação? Veja o que preparar antes de começar".
+- **Decisão**: a frase virou um quadro com fundo azul claro, borda lateral, ícone de lista de verificação, título "Primeira avaliação?", uma linha sobre o que reunir (grupo, documentos, contas de teste) e o botão "O que preparar antes de começar", que leva a #preparar. No celular o ícone some e o botão ocupa a largura toda.
+- **Origem**: pedido da usuária; texto da linha de apoio e desenho do quadro foram escolha do Claude, a partir da página de preparação.
+- **Verificação**: Chromium local, 1366 e 390 px; o botão abre #preparar.
+- **Reversão**: reverter este commit.
