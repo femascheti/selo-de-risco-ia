@@ -460,19 +460,20 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 
 /* ---------- logos: TLTL no topo à direita; rodapé com Realização à esquerda e Apoio à direita ---------- */
 .nav-tltl{padding:2px 4px}
-.nav-tltl img{height:54px!important;width:auto}
+.nav-tltl img{height:44px!important;width:auto}
 @media (min-width:1080px){
   .nav-in{grid-template-columns:auto 1fr auto auto;column-gap:20px}
+  .nav-tltl{margin-left:24px}
 }
 @media (max-width:1079px){
   .nav-brand{order:1}
   .nav-help{order:2;margin-left:auto}
-  .nav-tltl{order:3}
+  .nav-tltl{order:3;margin-left:12px}
   .nav-links{order:4}
 }
 @media (max-width:560px){
   .nav-tltl{margin-left:auto}
-  .nav-tltl img{height:42px!important}
+  .nav-tltl img{height:36px!important}
   .nav-help{order:3;width:100%}
   .nav-tltl{order:2}
 }
@@ -488,3 +489,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
   .foot-apoio{align-items:flex-start}
 }
 @media (max-width:560px){.site-foot .lg-tc{--lh:28px}}
+
+/* logo do Observatório um pouco menor */
+.nav-brand .logo-plate img{height:54px!important}
+@media (max-width:560px){.nav-brand .logo-plate img{height:42px!important}}

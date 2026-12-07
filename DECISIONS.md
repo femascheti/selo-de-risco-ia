@@ -142,3 +142,11 @@
 - **Origem**: pedido da usuária; o rótulo acima dos logos e as alturas de cada logo foram escolha do Claude.
 - **Verificação**: Chromium local, larguras de 1366, 1024 e 390 px, sem rolagem horizontal.
 - **Reversão**: reverter este commit.
+
+## 2026-12-07: logos do menu menores e mais espaço antes do TLTL
+
+- **Contexto**: a usuária achou o símbolo do TLTL muito próximo dos botões e pediu que ele e o logo do Observatório ficassem um pouco menores.
+- **Decisão**: símbolo do TLTL de 54 para 44 px (42 para 36 px no celular), com 24 px a mais de distância dos botões no computador e 12 px em telas médias. Logo do Observatório de 62 para 54 px (48 para 42 px no celular).
+- **Origem**: pedido da usuária; as medidas foram escolha do Claude.
+- **Verificação**: Chromium local, 1366, 1024 e 390 px.
+- **Reversão**: reverter este commit.
