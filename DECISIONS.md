@@ -134,3 +134,11 @@
 - **Decisão**: as duas caixas de texto ficam alinhadas pela base (o rótulo mais longo quebra para cima). O botão "Anexar imagem", a dica e as miniaturas passaram para uma linha própria, com a largura dos dois campos. A dica agora diz que a colagem funciona "em um dos campos acima".
 - **Verificação**: Chromium local, 1366 px (caixas na mesma altura) e 390 px (campos empilhados).
 - **Reversão**: reverter este commit.
+
+## 2026-12-07: logos reorganizados (TLTL no topo, Realização à esquerda e Apoio à direita no rodapé)
+
+- **Contexto**: a usuária pediu o símbolo do TLTL no canto superior direito; no rodapé, "Realização" à esquerda com o logo atual do TLTL e o logo primário do Teachers College, e "Apoio" à direita com a Fundação Itaú e a Fundação Telefônica Vivo; todos os logos em todas as páginas.
+- **Decisão**: novos arquivos `logos/logo-tltl-simbolo.png` (símbolo enviado, recortado e reduzido a 360 px) e `logos/logo-teachers-college.svg` (arquivo SVG enviado, sem alteração). O símbolo do TLTL entra no fim do menu fixo, que aparece em todas as páginas: à direita dos botões no computador, ao lado de "Como funciona" em telas médias e ao lado do logo do Observatório no celular. O rodapé, também comum a todas as páginas, foi dividido em dois grupos, cada um com o rótulo acima dos logos: Realização (TLTL/TC e Teachers College) à esquerda e Apoio (Itaú e Telefônica Vivo) à direita. Abaixo de 760 px, os grupos ficam um embaixo do outro.
+- **Origem**: pedido da usuária; o rótulo acima dos logos e as alturas de cada logo foram escolha do Claude.
+- **Verificação**: Chromium local, larguras de 1366, 1024 e 390 px, sem rolagem horizontal.
+- **Reversão**: reverter este commit.
